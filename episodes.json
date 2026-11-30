@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-11-29",
+      "file": "videos/newscast-2026-11-29.mp4",
+      "title_en": "Webb Watch 956 News Desk — November 29, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 29 de noviembre de 2026",
+      "desc_en": "Tonight's top stories: off-duty Border Patrol agent Abel Garza charged with murder in the death of his wife Myra Alejandra Landeros in South Laredo; 'Blade Runner 2099' is streaming, with Hunter Schaefer making franchise history; 11 people booked into the Webb County Jail on Nov. 28–29; and a water main break on Tilden Avenue leaves customers without water.",
+      "desc_es": "Las noticias de hoy: el agente de la Patrulla Fronteriza fuera de servicio Abel Garza es acusado de asesinato por la muerte de su esposa Myra Alejandra Landeros en el sur de Laredo; 'Blade Runner 2099' ya está en streaming, con Hunter Schaefer haciendo historia en la franquicia; 11 personas ingresaron a la cárcel del Condado de Webb del 28 al 29 de noviembre; y una rotura de tubería en Tilden Avenue deja a clientes sin agua."
+    },
+    {
       "date": "2026-11-28",
       "file": "videos/newscast-2026-11-28.mp4",
       "title_en": "Webb Watch 956 News Desk — November 28, 2026",
@@ -345,5 +353,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-11-28.mp4"
+  "latest": "videos/newscast-2026-11-29.mp4"
 }
