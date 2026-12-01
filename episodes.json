@@ -1,6 +1,7 @@
 {
   "episodes": [
-    {
+    {"date": "2026-11-30", "file": "videos/newscast-2026-11-30.mp4", "title_en": "Webb Watch 956 News Desk — November 30, 2026", "title_es": "Noticiero de Webb Watch 956 — 30 de noviembre de 2026", "desc_en": "Tonight's top stories: Dr. Tyler King endorses Alyssa Cigarroa for mayor as Mayor Trevino stays silent; the 'Grand Theft Auto VI' album debuts at No. 1 on the Billboard 200, the first video game soundtrack ever to top the chart; 50 ballots cast Sunday in District 8 early voting, bringing the reported total to 750 with two days left; and the Together We Rise Toy Drive collects Christmas toys for Laredo foster children through December 10.", "desc_es": "Las noticias de hoy: el Dr. Tyler King respalda a Alyssa Cigarroa para alcaldesa mientras el alcalde Treviño guarda silencio; el álbum de 'Grand Theft Auto VI' debuta en el número uno del Billboard 200, la primera banda sonora de un videojuego en lograrlo; 50 votos emitidos el domingo en la votación anticipada del Distrito 8, con un total reportado de 750 y dos días restantes; y la colecta de juguetes Together We Rise recoge juguetes navideños para niños en cuidado temporal hasta el 10 de diciembre."},
+        {
       "date": "2026-11-29",
       "file": "videos/newscast-2026-11-29.mp4",
       "title_en": "Webb Watch 956 News Desk — November 29, 2026",
@@ -353,5 +354,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-11-29.mp4"
+  "latest": "videos/newscast-2026-11-30.mp4"
 }
