@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-05",
+      "file": "videos/newscast-2026-12-05.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 5, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 5 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Christopher Nolan's The Odyssey earns a record 19 Critics Choice nominations; TAMIU's Ian Rono earns his second straight All-American honor with a 19th-place NCAA finish; Nuevo Laredo workers say new housing is out of reach — four homes on one tiny lot, 25 years of debt; and the U.S. immigration chill is emptying Nuevo Laredo's crossings and crushing auto insurance sales.",
+      "desc_es": "Las noticias de hoy: The Odyssey de Christopher Nolan logra un récord de 19 nominaciones a los Critics Choice; Ian Rono de TAMIU gana su segundo honor All-American consecutivo con un 19.º lugar en la NCAA; trabajadores de Nuevo Laredo dicen que la vivienda nueva está fuera de su alcance — cuatro casas en un lote diminuto, 25 años de deuda; y el frío migratorio de EE. UU. está vaciando los cruces de Nuevo Laredo y afectando las ventas de seguros de auto."
+    },
+    {
       "date": "2026-12-04",
       "file": "videos/newscast-2026-12-04.mp4",
       "title_en": "Webb Watch 956 News Desk — December 4, 2026",
@@ -393,5 +401,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-04.mp4"
+  "latest": "videos/newscast-2026-12-05.mp4"
 }
