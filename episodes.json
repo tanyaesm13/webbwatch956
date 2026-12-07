@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-06",
+      "file": "videos/newscast-2026-12-06.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 6, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 6 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Lily Collins to play Audrey Hepburn in 'Golightly,' Gia Coppola directing the making of 'Breakfast at Tiffany's'; Grand Ole Opry legend Jeanne Pruett, the 'Satin Sheets' singer, dies at 91; 10cc co-founder and pioneering video director Kevin Godley dies at 81; and a donation drop-off for Veronica Orozco's children is now open at The Good Barber.",
+      "desc_es": "Las noticias de hoy: Lily Collins interpretará a Audrey Hepburn en 'Golightly', con Gia Coppola dirigiendo la historia de 'Breakfast at Tiffany's'; la leyenda del Grand Ole Opry Jeanne Pruett, cantante de 'Satin Sheets', muere a los 91 años; Kevin Godley, cofundador de 10cc y director pionero de videos musicales, muere a los 81; y ya está abierto un centro de donaciones para los hijos de Veronica Orozco en The Good Barber."
+    },
+    {
       "date": "2026-12-05",
       "file": "videos/newscast-2026-12-05.mp4",
       "title_en": "Webb Watch 956 News Desk — December 5, 2026",
@@ -401,5 +409,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-05.mp4"
+  "latest": "videos/newscast-2026-12-06.mp4"
 }
