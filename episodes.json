@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-07",
+      "file": "videos/newscast-2026-12-07.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 7, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 7 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: 'The Odyssey' leads the 2027 Golden Globe nominations with nine nods; Nuevo Laredo adopts 17 national models to cut red tape on city permits and services; LISD names Nataly Diaz Martinez winner of its 2026 Christmas Card Art Contest; and Laredo International Airport moves into phase two of its terminal renovation.",
+      "desc_es": "Las noticias de hoy: 'The Odyssey' lidera las nominaciones a los Globos de Oro 2027 con nueve nominaciones; Nuevo Laredo adopta 17 modelos nacionales para simplificar los trámites y servicios de la ciudad; LISD nombra a Nataly Diaz Martinez ganadora de su Concurso de Arte de Tarjetas Navideñas 2026; y el Aeropuerto Internacional de Laredo entra en la fase dos de la renovación de su terminal."
+    },
+    {
       "date": "2026-12-06",
       "file": "videos/newscast-2026-12-06.mp4",
       "title_en": "Webb Watch 956 News Desk — December 6, 2026",
@@ -409,5 +417,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-06.mp4"
+  "latest": "videos/newscast-2026-12-07.mp4"
 }
