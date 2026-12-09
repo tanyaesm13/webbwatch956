@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-08",
+      "file": "videos/newscast-2026-12-08.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 8, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 8 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Laredo College Police Officer Jose Medellín is honored as Champion of Justice; Nuevo Laredo adopts the Sheinbaum plan to simplify permits and digitize city services; a free 'Christmas at the Zoo' family night comes Friday to Nuevo Laredo; and Sgt. Santa stops by the Laredo College Toy Drive giveaway.",
+      "desc_es": "Las noticias de hoy: el oficial José Medellín de Laredo College es reconocido como Campeón de la Justicia; Nuevo Laredo adopta el plan de Sheinbaum para simplificar trámites y digitalizar servicios; una noche familiar gratuita de 'Navidad en el Zoo' llega el viernes a Nuevo Laredo; y el Sargento Santa visita la entrega de juguetes de Laredo College."
+    },
+    {
       "date": "2026-12-07",
       "file": "videos/newscast-2026-12-07.mp4",
       "title_en": "Webb Watch 956 News Desk — December 7, 2026",
@@ -417,5 +425,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-07.mp4"
+  "latest": "videos/newscast-2026-12-08.mp4"
 }
