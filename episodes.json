@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-09",
+      "file": "videos/newscast-2026-12-09.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 9, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 9 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Querétaro firefighters train with Laredo crews to earn certification; the first bid is awarded in the plan to grow the World Trade Bridge from 8 to 18 lanes; Nuevo Laredo waives 100% of property-tax surcharges through December; and the Webb County Community Action Agency office at the Tracey O. King Community Center closes Thursday, Dec. 10.",
+      "desc_es": "Las noticias de hoy: bomberos de Querétaro entrenan con los bomberos de Laredo para obtener su certificación; se adjudica la primera licitación del plan para ampliar el Puente del Comercio Mundial de 8 a 18 carriles; Nuevo Laredo condona el 100% de los recargos del impuesto predial durante diciembre; y la oficina de la Agencia de Acción Comunitaria del Condado de Webb en el Centro Comunitario Tracey O. King cierra el jueves 10 de diciembre."
+    },
+    {
       "date": "2026-12-08",
       "file": "videos/newscast-2026-12-08.mp4",
       "title_en": "Webb Watch 956 News Desk — December 8, 2026",
@@ -425,5 +433,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-08.mp4"
+  "latest": "videos/newscast-2026-12-09.mp4"
 }
