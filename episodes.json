@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-10",
+      "file": "videos/newscast-2026-12-10.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 10, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 10 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Margot Robbie, Jacob Elordi, Audra McDonald and Magic Johnson will co-chair the 2027 Met Gala; early voting ends in the Laredo runoff with 15,943 ballots cast; the mayor approves a manual recount in the District 8 council race; and the Federal Reserve raises rates again — its second hike of 2026.",
+      "desc_es": "Las noticias de hoy: Margot Robbie, Jacob Elordi, Audra McDonald y Magic Johnson presidirán la Gala del Met 2027; termina la votación anticipada en la segunda vuelta de Laredo con 15,943 votos emitidos; el alcalde aprueba un recuento manual en la contienda del Distrito 8; y la Reserva Federal sube las tasas de nuevo, su segundo aumento de 2026."
+    },
+    {
       "date": "2026-12-09",
       "file": "videos/newscast-2026-12-09.mp4",
       "title_en": "Webb Watch 956 News Desk — December 9, 2026",
@@ -433,5 +441,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-09.mp4"
+  "latest": "videos/newscast-2026-12-10.mp4"
 }
