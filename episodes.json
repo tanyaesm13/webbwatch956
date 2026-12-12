@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-11",
+      "file": "videos/newscast-2026-12-11.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 11, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 11 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: 'Zero A.D.: The Birth of Christ' opens with 820,000 tickets already sold; Laredo Council faces a $38.97 million Axon police-tech decision Dec. 15; ERCOT says data centers could triple Texas electricity demand by 2032; and 31.5 million Nutribullet blenders are recalled over burn and cut hazards.",
+      "desc_es": "Las noticias de hoy: 'Zero A.D.: The Birth of Christ' se estrena con 820,000 boletos ya vendidos; el Concejo de Laredo enfrenta una decisión de $38.97 millones sobre tecnología policial de Axon el 15 de diciembre; ERCOT dice que los centros de datos podrían triplicar la demanda de electricidad en Texas para 2032; y retiran 31.5 millones de licuadoras Nutribullet por riesgos de quemaduras y cortes."
+    },
+    {
       "date": "2026-12-10",
       "file": "videos/newscast-2026-12-10.mp4",
       "title_en": "Webb Watch 956 News Desk — December 10, 2026",
@@ -441,5 +449,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-10.mp4"
+  "latest": "videos/newscast-2026-12-11.mp4"
 }
