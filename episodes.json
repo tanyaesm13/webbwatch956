@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-12",
+      "file": "videos/newscast-2026-12-12.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 12, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 12 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Nuevo Laredo offers a free balloon art course for young people Sunday, Dec. 13; the Senate passes a stopgap 82-14, averting a shutdown and funding the government through March 19; the CDC raises the measles death count to 17 as U.S. cases reach 7,828; and Maryland declares the first state cyber emergency as attacks hit unemployment systems, with Texas among the states affected.",
+      "desc_es": "Las noticias de hoy: Nuevo Laredo ofrece un curso gratuito de globoflexia para jóvenes el domingo 13 de diciembre; el Senado aprueba una medida provisional 82-14, evitando un cierre y financiando al gobierno hasta el 19 de marzo; los CDC elevan a 17 las muertes por sarampión mientras los casos en EE. UU. llegan a 7,828; y Maryland declara la primera emergencia cibernética estatal ante ataques a sistemas de desempleo, con Texas entre los estados afectados."
+    },
+    {
       "date": "2026-12-11",
       "file": "videos/newscast-2026-12-11.mp4",
       "title_en": "Webb Watch 956 News Desk — December 11, 2026",
@@ -449,5 +457,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-11.mp4"
+  "latest": "videos/newscast-2026-12-12.mp4"
 }
