@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-14",
+      "file": "videos/newscast-2026-12-14.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 14, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 14 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: the 'Avengers: Doomsday' world premiere streams live from Los Angeles ahead of its Friday opening; Laredo lands a $25 million federal BUILD grant for World Trade Bridge expansion, with a $9.56 million local match; 20 Ryan Elementary students shop with Laredo police at the Heroes and Helpers Target event; and Pinkster the Barber and community sponsors host a Christmas Toy Drive on December 20.",
+      "desc_es": "Las noticias de hoy: el estreno mundial de 'Avengers: Doomsday' se transmite en vivo desde Los Ángeles antes de su apertura el viernes; Laredo recibe una subvención federal BUILD de $25 millones para la expansión del Puente de Comercio Mundial, con una aportación local de $9.56 millones; 20 estudiantes de Ryan Elementary compran con policías de Laredo en el evento Heroes and Helpers en Target; y Pinkster the Barber y patrocinadores de la comunidad organizan una colecta de juguetes de Navidad el 20 de diciembre."
+    },
+    {
       "date": "2026-12-13",
       "file": "videos/newscast-2026-12-13.mp4",
       "title_en": "Webb Watch 956 News Desk — December 13, 2026",
@@ -465,5 +473,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-13.mp4"
+  "latest": "videos/newscast-2026-12-14.mp4"
 }
