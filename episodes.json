@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-15",
+      "file": "videos/newscast-2026-12-15.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 15, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 15 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: 'Avengers: Doomsday' and 'Dune: Part Three' pass $100 million in advance ticket sales at AMC, a chain record, with nearly 250,000 fans buying seats for both films; Laredo City Council canvasses the December 5 District 8 special election today, with a manual recount of every ballot Wednesday, December 16; Mexican lucha libre legend Gran Cochise, Juan José Barrón Medina, dies at 74; and Nuevo Laredo keeps city services open with on-duty crews through the holiday vacation, December 21 to January 5.",
+      "desc_es": "Las noticias de hoy: 'Avengers: Doomsday' y 'Dune: Part Three' superan los $100 millones en venta anticipada de boletos en AMC, un récord de la cadena, con casi 250,000 aficionados comprando asientos para ambas películas; el Concejo Municipal de Laredo certifica hoy la elección especial del Distrito 8 del 5 de diciembre, con un recuento manual de cada boleta el miércoles 16 de diciembre; muere a los 74 años la leyenda de la lucha libre mexicana Gran Cochise, Juan José Barrón Medina; y Nuevo Laredo mantiene abiertos los servicios municipales con personal de guardia durante las vacaciones, del 21 de diciembre al 5 de enero."
+    },
+    {
       "date": "2026-12-14",
       "file": "videos/newscast-2026-12-14.mp4",
       "title_en": "Webb Watch 956 News Desk — December 14, 2026",
@@ -473,5 +481,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-14.mp4"
+  "latest": "videos/newscast-2026-12-15.mp4"
 }
