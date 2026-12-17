@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-16",
+      "file": "videos/newscast-2026-12-16.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 16, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 16 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: the Sixth Annual Grinchmas at Fasken brings a free holiday night to District 7 on Friday, December 18, from 5 to 9 p.m.; the LBJ Lady Wolves snap a 17-game district losing streak, beating Southwest Legacy 40-36 behind late free throws from Katelynn Garcia; a 28-year-old motorcyclist is injured in a collision with an SUV at Carranza and Tamaulipas in Nuevo Laredo's colonia Guerrero and taken to the IMSS hospital; and Nuevo Laredo city offices go on holiday guard December 21 to January 5, with City Hall changing how it works rather than closing.",
+      "desc_es": "Las noticias de hoy: la sexta edición anual de Grinchmas en Fasken trae una noche festiva gratuita al Distrito 7 el viernes 18 de diciembre, de 5 a 9 p.m.; las Lady Wolves de LBJ rompen una racha de 17 derrotas en el distrito al vencer 40-36 a Southwest Legacy con tiros libres tardíos de Katelynn Garcia; un motociclista de 28 años resulta herido en una colisión con una SUV en Carranza y Tamaulipas, en la colonia Guerrero de Nuevo Laredo, y es trasladado al hospital del IMSS; y las oficinas municipales de Nuevo Laredo quedan con personal de guardia del 21 de diciembre al 5 de enero, con el Ayuntamiento cambiando su forma de trabajar en lugar de cerrar."
+    },
+    {
       "date": "2026-12-15",
       "file": "videos/newscast-2026-12-15.mp4",
       "title_en": "Webb Watch 956 News Desk — December 15, 2026",
@@ -481,5 +489,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-15.mp4"
+  "latest": "videos/newscast-2026-12-16.mp4"
 }
