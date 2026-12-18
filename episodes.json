@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-17",
+      "file": "videos/newscast-2026-12-17.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 17, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 17 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Denis Villeneuve says Robert Pattinson's James Bond will be a magnetic rock-star Bond with inner darkness, ambiguity and humor, with no release date yet; TAMIU undergraduates can apply now for paid student research assistant positions working alongside faculty in Spring 2027, with applications closing January 11, 2027; 32 entrepreneurs receive certificates of completion for TAMIU's Small Business Development Center Small Business Management Program, celebrated with family, instructors and partners; and Nuevo Laredo's Municipal Civil Protection Council holds its second ordinary session, agreeing to strengthen coordination to protect residents during the 2026-2027 winter season.",
+      "desc_es": "Las noticias de hoy: Denis Villeneuve dice que el James Bond de Robert Pattinson será un Bond magnético estilo estrella de rock, con oscuridad interior, ambigüedad y humor, aún sin fecha de estreno; los estudiantes de licenciatura de TAMIU ya pueden postularse para puestos pagados de asistente de investigación estudiantil junto al profesorado en la primavera de 2027, con solicitudes hasta el 11 de enero de 2027; 32 emprendedores reciben certificados de finalización del Programa de Gestión de Pequeñas Empresas del Centro de Desarrollo de Pequeñas Empresas de TAMIU, celebrados con familia, instructores y socios; y el Consejo Municipal de Protección Civil de Nuevo Laredo celebra su segunda sesión ordinaria y acuerda fortalecer la coordinación para proteger a los residentes durante la temporada invernal 2026-2027."
+    },
+    {
       "date": "2026-12-16",
       "file": "videos/newscast-2026-12-16.mp4",
       "title_en": "Webb Watch 956 News Desk — December 16, 2026",
@@ -489,5 +497,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-16.mp4"
+  "latest": "videos/newscast-2026-12-17.mp4"
 }
