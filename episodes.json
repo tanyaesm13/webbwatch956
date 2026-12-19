@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-18",
+      "file": "videos/newscast-2026-12-18.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 18, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 18 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: NASA confirms the tightest supermassive black hole pair ever found in the young universe, with direct evidence from its Chandra X-ray Observatory; 36 bread products are recalled over possible aluminum fragments, with Texas not in the distribution list; draft registration goes automatic today for men 18 to 25 as a federal law shifts Selective Service registration to the federal government itself, with no rule explaining how; and more than 600 Laredo children receive Angel Tree gifts as the Salvation Army nears its 635-child goal.",
+      "desc_es": "Las noticias de hoy: la NASA confirma el par de agujeros negros supermasivos más cercano jamás encontrado en el universo joven, con evidencia directa de su Observatorio de Rayos X Chandra; retiran 36 productos de pan por posibles fragmentos de aluminio, y Texas no está en la lista de distribución; el registro para el servicio militar se vuelve automático hoy para los hombres de 18 a 25 años, ya que una ley federal traslada el registro del Servicio Selectivo al propio gobierno federal, sin una regla que explique cómo; y más de 600 niños de Laredo reciben regalos del Angel Tree mientras el Ejército de Salvación se acerca a su meta de 635 niños."
+    },
+    {
       "date": "2026-12-17",
       "file": "videos/newscast-2026-12-17.mp4",
       "title_en": "Webb Watch 956 News Desk — December 17, 2026",
@@ -497,5 +505,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-17.mp4"
+  "latest": "videos/newscast-2026-12-18.mp4"
 }
