@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-19",
+      "file": "videos/newscast-2026-12-19.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 19, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 19 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Halo gets its first movie and Warcraft gets a TV series in an Xbox–Skydance deal announced December 18, with the Warcraft series from the Fallout producers; all 28 Martin High School dual enrollment students pass, earning a promised pie-in-the-face celebration with their teacher; the Laredo Salvation Army seeks bell-ringing volunteers, with about five volunteers and its holiday fundraising goal still unmet; and the Laredo Heat U19 Boys capture the UPSL Texas Central Conference Division 2 championship and the WDDOA Platinum Division state title.",
+      "desc_es": "Las noticias de hoy: Halo tendrá su primera película y Warcraft una serie de televisión en un acuerdo entre Xbox y Skydance anunciado el 18 de diciembre, con la serie de Warcraft a cargo de los productores de Fallout; los 28 estudiantes de doble inscripción de Martin High School aprobaron, ganándose una celebración prometida de pastel en la cara con su maestro; el Ejército de Salvación de Laredo busca voluntarios para tocar la campana, con unos cinco voluntarios y su meta navideña de recaudación aún sin alcanzar; y los Laredo Heat U19 Boys ganan el campeonato de la División 2 de la Conferencia Texas Central de la UPSL y el título estatal de la División Platinum de la WDDOA."
+    },
+    {
       "date": "2026-12-18",
       "file": "videos/newscast-2026-12-18.mp4",
       "title_en": "Webb Watch 956 News Desk — December 18, 2026",
@@ -505,5 +513,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-18.mp4"
+  "latest": "videos/newscast-2026-12-19.mp4"
 }
