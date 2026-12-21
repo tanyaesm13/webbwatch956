@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-20",
+      "file": "videos/newscast-2026-12-20.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 20, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 20 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Avengers: Doomsday sets a $180 million North American opening-day record while Dune: Part Three takes $40 million in the shared Dunesday launch; the Laredo Area Community Foundation awards $315,000 in grants in one evening at its 21st annual grant disbursement and donor appreciation ceremony; the Boys and Girls Clubs of Laredo names its 2027 board and officers as it prepares to expand in South Laredo and at Russell Terrace; and Pedro Villarreal Jr., 19, pleads guilty to first-degree aggravated robbery and is sentenced to 20 years in state prison.",
+      "desc_es": "Las noticias de hoy: Avengers: Doomsday establece un récord de $180 millones en su día de estreno en Norteamérica, mientras Dune: Part Three recauda $40 millones en el lanzamiento compartido Dunesday; la Laredo Area Community Foundation entrega $315,000 en subvenciones en una sola noche durante su 21.ª ceremonia anual de entrega de subvenciones y reconocimiento a donantes; los Boys and Girls Clubs de Laredo nombran su junta y oficiales de 2027 mientras se preparan para expandirse en el sur de Laredo y en Russell Terrace; y Pedro Villarreal Jr., de 19 años, se declara culpable de robo agravado en primer grado y es sentenciado a 20 años en una prisión estatal."
+    },
+    {
       "date": "2026-12-19",
       "file": "videos/newscast-2026-12-19.mp4",
       "title_en": "Webb Watch 956 News Desk — December 19, 2026",
@@ -513,5 +521,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-19.mp4"
+  "latest": "videos/newscast-2026-12-20.mp4"
 }
