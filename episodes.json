@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-22",
+      "file": "videos/newscast-2026-12-22.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 22, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 22 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Laredo's Golden Dancers take Christmas singing and dancing to older adults around town; Rep. Lauren Boebert resigns from the House two weeks early after losing reelection, effective Dec. 21; the FDA posts four Dec. 21 recall notices covering baby Smart Socks, chocolate lentils and two hospital devices; and the International Space Station loses one of two cooling loops after a pump failure, with NASA saying the crew is safe on Loop A.",
+      "desc_es": "Las noticias de hoy: las Golden Dancers de Laredo llevan canto y baile navideño a adultos mayores en distintos lugares de la ciudad; la representante Lauren Boebert renuncia a la Cámara dos semanas antes tras perder la reelección, efectivo el 21 de diciembre; la FDA publica cuatro avisos de retiro del 21 de diciembre sobre calcetines inteligentes para bebés, lentejas de chocolate y dos dispositivos hospitalarios; y la Estación Espacial Internacional pierde uno de sus dos circuitos de enfriamiento tras la falla de una bomba, mientras la NASA dice que la tripulación está segura en el Circuito A."
+    },
+    {
       "date": "2026-12-20",
       "file": "videos/newscast-2026-12-20.mp4",
       "title_en": "Webb Watch 956 News Desk — December 20, 2026",
@@ -521,5 +529,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-20.mp4"
+  "latest": "videos/newscast-2026-12-22.mp4"
 }
