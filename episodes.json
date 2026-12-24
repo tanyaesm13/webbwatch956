@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-23",
+      "file": "videos/newscast-2026-12-23.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 23, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 23 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: a 58-year-old cyclist dies at Hospital General de Nuevo Laredo after being struck Monday night while crossing Carretera Aeropuerto; holiday traffic on the Monterrey–Nuevo Laredo Highway jumps more than 50 percent, from about 16,000 to as many as 25,000 vehicles a day, as SICT reinforces the Sabinas Hidalgo toll plaza; a red flag warning is in effect for Webb County until 6 p.m. Wednesday, with outdoor burning not recommended; and Nintendo's first trailer for its live-action The Legend of Zelda reveals Uli Latukefu as Ganondorf and an April 30, 2027 theatrical release.",
+      "desc_es": "Las noticias de hoy: un ciclista de 58 años muere en el Hospital General de Nuevo Laredo tras ser atropellado el lunes por la noche al cruzar la Carretera Aeropuerto; el tráfico navideño en la carretera Monterrey–Nuevo Laredo aumenta más del 50 por ciento, de unos 16,000 a hasta 25,000 vehículos al día, mientras la SICT refuerza la caseta de Sabinas Hidalgo; hay un aviso de bandera roja vigente para el condado de Webb hasta las 6 p.m. del miércoles, y no se recomienda quemar al aire libre; y el primer avance de Nintendo para su película de acción real The Legend of Zelda revela a Uli Latukefu como Ganondorf y un estreno en cines el 30 de abril de 2027."
+    },
+    {
       "date": "2026-12-22",
       "file": "videos/newscast-2026-12-22.mp4",
       "title_en": "Webb Watch 956 News Desk — December 22, 2026",
@@ -529,5 +537,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-22.mp4"
+  "latest": "videos/newscast-2026-12-23.mp4"
 }
