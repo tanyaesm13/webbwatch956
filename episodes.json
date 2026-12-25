@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "file": "videos/newscast-2026-12-24.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 24, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 24 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Laredo ISD school nurse Becky Ramirez earns TAMIU's Extraordinary Preceptor Award, a first for the district; Nuevo Laredo is named a risk zone as Tamaulipas activates its cold-weather emergency plan for Christmas; a five-year farm bill is signed into law, delaying the SNAP cost shift and expanding E15; and the CDC warns mpox clade Ib is now spreading within the U.S., with more than 360 cases.",
+      "desc_es": "Las noticias de hoy: la enfermera escolar de Laredo ISD Becky Ramirez recibe el premio Preceptora Extraordinaria de TAMIU, la primera del distrito; Nuevo Laredo es nombrado zona de riesgo mientras Tamaulipas activa su plan emergente por frío para Navidad; se firma la ley agrícola de cinco años, con retraso al costo estatal de SNAP y expansión del E15; y los CDC advierten que el clado Ib del mpox ya se transmite dentro de EE. UU., con más de 360 casos."
+    },
+    {
       "date": "2026-12-23",
       "file": "videos/newscast-2026-12-23.mp4",
       "title_en": "Webb Watch 956 News Desk — December 23, 2026",
@@ -537,5 +545,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-23.mp4"
+  "latest": "videos/newscast-2026-12-24.mp4"
 }
