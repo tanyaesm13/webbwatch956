@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-25",
+      "file": "videos/newscast-2026-12-25.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 25, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 25 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: HBO's Harry Potter and the Philosopher's Stone premieres Christmas Day with two episodes, a new trio at Hogwarts, and weekly Sundays through the Feb. 7 finale; Webb County unveils plans to turn 150-plus acres at the 1848 Fairgrounds into an events destination; a 40-year-old Laredo man faces eight charges after a domestic-violence report, pursuit and crash, police say; and eastbound Victoria and Houston streets are closed in Laredo on Christmas, with barricades on Farragut.",
+      "desc_es": "Las noticias de hoy: Harry Potter and the Philosopher's Stone de HBO se estrena el día de Navidad con dos episodios, un nuevo trío en Hogwarts y entregas semanales los domingos hasta el final del 7 de febrero; el condado de Webb presenta planes para convertir más de 150 acres de los terrenos feriales 1848 en un destino para eventos; un hombre de Laredo de 40 años enfrenta ocho cargos tras un reporte de violencia doméstica, una persecución y un choque, según la policía; y las calles Victoria y Houston hacia el este están cerradas en Laredo en Navidad, con barricadas en Farragut."
+    },
+    {
       "date": "2026-12-24",
       "file": "videos/newscast-2026-12-24.mp4",
       "title_en": "Webb Watch 956 News Desk — December 24, 2026",
@@ -545,5 +553,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-24.mp4"
+  "latest": "videos/newscast-2026-12-25.mp4"
 }
