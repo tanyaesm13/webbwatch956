@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-26",
+      "file": "videos/newscast-2026-12-26.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 26, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 26 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Bethany House serves pozole to nearly 150 neighbors on Christmas Eve, with Laredo Pageant Productions and Miss Laredo helping; Slithers & Glitter launches Toys Pa'l Barrio to reach Laredo children through neighborhood groups; the Colombia Solidarity Bridge opens an hour early — 7 a.m. into Mexico through Jan. 17, empty trucks through March 5; and Wham! make chart history as 'Last Christmas' takes the UK Christmas No. 1 for a record third time, with 19.8 million UK streams in a week.",
+      "desc_es": "Las noticias de hoy: Bethany House sirve pozole a casi 150 vecinos en Nochebuena, con ayuda de Laredo Pageant Productions y Miss Laredo; Slithers & Glitter lanza Toys Pa'l Barrio para llegar a los niños de Laredo a través de grupos vecinales; el Puente Colombia-Solidaridad abre una hora antes: 7 a.m. hacia México hasta el 17 de enero, camiones vacíos hasta el 5 de marzo; y Wham! hace historia cuando 'Last Christmas' logra el número 1 navideño del Reino Unido por tercera vez récord, con 19.8 millones de reproducciones en una semana."
+    },
+    {
       "date": "2026-12-25",
       "file": "videos/newscast-2026-12-25.mp4",
       "title_en": "Webb Watch 956 News Desk — December 25, 2026",
@@ -553,5 +561,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-25.mp4"
+  "latest": "videos/newscast-2026-12-26.mp4"
 }
