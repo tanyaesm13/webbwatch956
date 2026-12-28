@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-27",
+      "file": "videos/newscast-2026-12-27.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 27, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 27 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: the Laredo Chamber's Vision 2027 Conference brings the economic outlook to Sames Auto Arena on January 19, focused on financing and technology; Webb County still has 12 active New World screwworm cases, the newest recorded December 23, with Zapata County at four and movement restrictions in place; Nuevo Laredo says it paid off 580 million pesos and closed 2026 with zero debt, a year ahead of its 2027 goal; and Abbott recalls 52 lots of hospital nutrition cartons over possible spoilage, with retail Ensure, Glucerna and infant formula not affected.",
+      "desc_es": "Las noticias de hoy: la Conferencia Visión 2027 de la Cámara de Laredo trae el panorama económico al Sames Auto Arena el 19 de enero, enfocada en financiamiento y tecnología; el condado de Webb sigue con 12 casos activos de gusano barrenador del Nuevo Mundo, el más reciente registrado el 23 de diciembre, con el condado de Zapata en cuatro y restricciones de movimiento vigentes; Nuevo Laredo dice que liquidó 580 millones de pesos y cerró 2026 con deuda cero, un año antes de su meta de 2027; y Abbott retira 52 lotes de cartones de nutrición hospitalaria por posible deterioro, sin afectar Ensure y Glucerna de venta al público ni la fórmula infantil."
+    },
+    {
       "date": "2026-12-26",
       "file": "videos/newscast-2026-12-26.mp4",
       "title_en": "Webb Watch 956 News Desk — December 26, 2026",
@@ -561,5 +569,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-26.mp4"
+  "latest": "videos/newscast-2026-12-27.mp4"
 }
