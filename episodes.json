@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-28",
+      "file": "videos/newscast-2026-12-28.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 28, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 28 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: a Coca-Cola delivery truck rolls over on Boulevard Lago de Chapala in Nuevo Laredo, leaving one of three workers with neck pain; Nuevo Laredo drivers have until December 31 to use tax incentives on driver's licenses, plates and vehicle control fees; Laredo announces New Year holiday closures, with El Metro not running January 1 and normal city operations resuming January 4; and at the Christmas box office, Avengers: Doomsday passes $1.5 billion worldwide as Jumanji: Open World sets a Christmas Day record.",
+      "desc_es": "Las noticias de hoy: un camión repartidor de Coca-Cola se vuelca en el bulevar Lago de Chapala en Nuevo Laredo y deja a uno de tres trabajadores con dolor en el cuello; los conductores de Nuevo Laredo tienen hasta el 31 de diciembre para usar incentivos fiscales en licencias de conducir, placas y derechos de control vehicular; Laredo anuncia cierres por el feriado de Año Nuevo, con El Metro sin servicio el 1 de enero y las operaciones normales de la ciudad reanudándose el 4 de enero; y en la taquilla navideña, Avengers: Doomsday supera los 1,500 millones de dólares en todo el mundo mientras Jumanji: Open World marca un récord de Navidad."
+    },
+    {
       "date": "2026-12-27",
       "file": "videos/newscast-2026-12-27.mp4",
       "title_en": "Webb Watch 956 News Desk — December 27, 2026",
@@ -569,5 +577,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-27.mp4"
+  "latest": "videos/newscast-2026-12-28.mp4"
 }
