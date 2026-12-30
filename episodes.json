@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "file": "videos/newscast-2026-12-29.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 29, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 29 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Webb County projects $8.43 million in investment income through 2031, Treasurer Raul Reyes announces, with about 64 percent expected in 2027 and 2028; the Sergio Mendez murder case could be Webb County's first cold case to go to trial, the DA says, with a final hearing January 5 and jury selection January 11; free winter break crafts at the Bruni Plaza Branch Library Tuesday and Wednesday afternoon, open to the public; and Laredo police warn against celebratory gunfire and DWI on New Year's Eve, with extra personnel on patrol.",
+      "desc_es": "Las noticias de hoy: el condado de Webb proyecta 8.43 millones de dólares en ingresos por inversiones hasta 2031, anuncia el tesorero Raul Reyes, con cerca del 64 por ciento esperado en 2027 y 2028; el caso de asesinato de Sergio Mendez podría ser el primer caso frío del condado de Webb en llegar a juicio, dice la fiscalía, con audiencia final el 5 de enero y selección de jurado el 11 de enero; manualidades gratis de vacaciones de invierno en la biblioteca sucursal Bruni Plaza el martes y miércoles por la tarde, abiertas al público; y la policía de Laredo advierte contra los disparos de celebración y conducir ebrio en Año Nuevo, con personal extra en patrulla."
+    },
+    {
       "date": "2026-12-28",
       "file": "videos/newscast-2026-12-28.mp4",
       "title_en": "Webb Watch 956 News Desk — December 28, 2026",
@@ -577,5 +585,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-28.mp4"
+  "latest": "videos/newscast-2026-12-29.mp4"
 }
