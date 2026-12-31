@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2026-12-30",
+      "file": "videos/newscast-2026-12-30.mp4",
+      "title_en": "Webb Watch 956 News Desk — December 30, 2026",
+      "title_es": "Noticiero de Webb Watch 956 — 30 de diciembre de 2026",
+      "desc_en": "Tonight's top stories: Laredo Fire Captain Jesus Murillo retires after 23 years and 9 months of service; Idaho woman Alexis Garcia, 27, has pleaded not guilty to a felony charge in a case involving a 16-year-old, court documents say; Laredo police 2026 murder listings name seven victims from January through November; and Webb County Commissioners John C. Galo and Ricardo A. Jaime share New Year greetings for 2027.",
+      "desc_es": "Las noticias de hoy: el capitán de bomberos de Laredo, Jesus Murillo, se retira tras 23 años y 9 meses de servicio; Alexis Garcia, de 27 años, de Idaho, se declaró no culpable de un cargo grave en un caso que involucra a un menor de 16 años, según documentos judiciales; los listados de homicidios de 2026 de la policía de Laredo nombran a siete víctimas de enero a noviembre; y los comisionados del condado de Webb, John C. Galo y Ricardo A. Jaime, comparten saludos de Año Nuevo para 2027."
+    },
+    {
       "date": "2026-12-29",
       "file": "videos/newscast-2026-12-29.mp4",
       "title_en": "Webb Watch 956 News Desk — December 29, 2026",
@@ -585,5 +593,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-29.mp4"
+  "latest": "videos/newscast-2026-12-30.mp4"
 }
