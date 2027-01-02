@@ -1,6 +1,14 @@
 {
   "episodes": [
     {
+      "date": "2027-01-01",
+      "file": "videos/newscast-2027-01-01.mp4",
+      "title_en": "Webb Watch 956 News Desk — January 1, 2027",
+      "title_es": "Noticiero de Webb Watch 956 — 1 de enero de 2027",
+      "desc_en": "Tonight's top stories: 'Pendulum' opens New Year's Day on 1,187 screens, the only new wide release of 2027's first weekend; Laredo man Jaime Gonzalez, 26, gets eight years' probation after a guilty plea in a knife-threat case; Laredo Utilities moves closer to its own 24/7 water testing lab; and Lake Casa Blanca starts 2027 on the trail with three First Day hikes.",
+      "desc_es": "Las noticias de hoy: 'Pendulum' se estrena en Año Nuevo en 1,187 salas, el único estreno amplio nuevo del primer fin de semana de 2027; Jaime Gonzalez, de 26 años, de Laredo, recibe ocho años de libertad condicional tras declararse culpable en un caso de amenaza con cuchillo; Servicios Públicos de Laredo se acerca a su propio laboratorio de análisis de agua 24/7; y el Lago Casa Blanca comienza 2027 en el sendero con tres caminatas del Primer Día."
+    },
+    {
       "date": "2026-12-31",
       "file": "videos/newscast-2026-12-31.mp4",
       "title_en": "Webb Watch 956 News Desk — December 31, 2026",
@@ -601,5 +609,5 @@
       "title_es": "Noticiero de Webb Watch 956 — Estreno"
     }
   ],
-  "latest": "videos/newscast-2026-12-31.mp4"
+  "latest": "videos/newscast-2027-01-01.mp4"
 }
